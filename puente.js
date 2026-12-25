@@ -17,7 +17,7 @@ function mostrar(nota, boton, accion) {
 
 async function pedirLista() {
   try {
-    const r = await fetch('version.json', { cache: 'no-store' });
+    const r = await fetch('version.json', { cache: 'no-store', signal: AbortSignal.timeout(6000) });
     if (r.ok) {
       const nueva = await r.json();
       localStorage.ultima = JSON.stringify(nueva);
@@ -106,6 +106,8 @@ async function jugar(version) {
     });
     await motor.startGame();
     $('inicio').hidden = true;
+    despierto();
+    document.addEventListener('visibilitychange', despierto);
   } catch (error) {
     console.error(error);
     document.body.classList.remove('jugando');
@@ -114,7 +116,13 @@ async function jugar(version) {
   }
 }
 
+// Que la pantalla no se apague jugando: cortaría la partida en línea.
+async function despierto() {
+  try { if (document.visibilityState === 'visible') await navigator.wakeLock?.request('screen'); } catch (_) { /* batería baja */ }
+}
+
 async function empezar() {
+  mostrar('Preparando…');
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(console.error);
   if (!window.caches || !window.DecompressionStream) return mostrar(window.isSecureContext ? 'Hace falta iOS 16.4 o posterior.' : 'Abre esta página con https.');
   const guardada = JSON.parse(localStorage.jugable || 'null');

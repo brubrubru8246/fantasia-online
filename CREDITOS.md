@@ -151,3 +151,6 @@ Fotos de Poly Haven (CC0), reducidas a 24-48 pixeles (el cielo, a 512x256) y con
 | suelos.png (cultivo) | [withered_grass](https://polyhaven.com/a/withered_grass) |
 | suelos.png (adoquin) | [cobblestone_floor_08](https://polyhaven.com/a/cobblestone_floor_08) |
 | cielo.png | [kloofendal_48d_partly_cloudy_puresky](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) |
+
+## PeerJS
+Las partidas en línea usan PeerJS 1.5.4 (licencia MIT) y su servicio público para que los jugadores se encuentren.
