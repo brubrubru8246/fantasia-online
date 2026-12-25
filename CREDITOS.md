@@ -10,6 +10,16 @@ Todo se redujo a muy baja resolución.
 - Lanza, garrote, guadaña, hacha del verdugo, mandoble, armaduras, amuletos, grimorios, arco, Filo del Alba, esqueleto, troll, mano, conjuros, pociones, oro y título: hechos para este juego.
 - Letra: Inter, licencia SIL Open Font (assets/ui/Inter-OFL.txt).
 
+# Canciones del trovador
+
+Recortadas, limpiadas y bajadas de calidad (arte/trovador.py). A las dos primeras se les añadió una guitarra.
+
+- *Pecador, contempla*, canto tradicional: [Fundación Joaquín Díaz, ATO 00033 09](https://commons.wikimedia.org/wiki/File:Fundaci%C3%B3n_Joaqu%C3%ADn_D%C3%ADaz_-_ATO_00033_09.ogg), grabado en Villabrágima (Valladolid) en 1983. Licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); la versión de este juego se comparte con la misma licencia.
+- *A chantar m'er*, Comtessa de Dia (siglo XII): [A Chantar2.ogg](https://commons.wikimedia.org/wiki/File:A_Chantar2.ogg), voz de Makemi. Dominio público.
+- *Fata la parte*, Juan del Encina: [Collegium Vocale](https://commons.wikimedia.org/wiki/File:Juan_del_Encina_--_Fata_la_parte.ogg). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+Trovador: [Lutenist](https://commons.wikimedia.org/wiki/File:Wincenty_Trojanowski_-_Lutenist_-_MP_2074_MNW_-_National_Museum_in_Warsaw.jpg), Wincenty Trojanowski, Museo Nacional de Varsovia. Dominio público.
+
 # Gente de las calles
 
 Figuras del *Trachtenbuch* de Christoph Weiditz (década de 1530), Wikimedia Commons, dominio público o CC0. Recortadas y reducidas.
