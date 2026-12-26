@@ -12,11 +12,17 @@ Todo se redujo a muy baja resolución.
 
 # Canciones del trovador
 
-Recortadas, limpiadas y bajadas de calidad (arte/trovador.py). A las dos primeras se les añadió una guitarra.
+Recortadas, limpiadas y bajadas de calidad (arte/trovador.py). A *Pecador, contempla* y *A chantar m'er* se les añadió una guitarra.
 
 - *Pecador, contempla*, canto tradicional: [Fundación Joaquín Díaz, ATO 00033 09](https://commons.wikimedia.org/wiki/File:Fundaci%C3%B3n_Joaqu%C3%ADn_D%C3%ADaz_-_ATO_00033_09.ogg), grabado en Villabrágima (Valladolid) en 1983. Licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); la versión de este juego se comparte con la misma licencia.
 - *A chantar m'er*, Comtessa de Dia (siglo XII): [A Chantar2.ogg](https://commons.wikimedia.org/wiki/File:A_Chantar2.ogg), voz de Makemi. Dominio público.
 - *Fata la parte*, Juan del Encina: [Collegium Vocale](https://commons.wikimedia.org/wiki/File:Juan_del_Encina_--_Fata_la_parte.ogg). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- *Santa Maria, strela do dia*, cantiga 100 de Alfonso X (siglo XIII): [Santa Maria.ogg](https://commons.wikimedia.org/wiki/File:Santa_Maria.ogg), voz de Makemi. Dominio público. Con guitarra añadida.
+- *Scarborough Fair*, balada tradicional inglesa: [Scarborough Fair.ogg](https://commons.wikimedia.org/wiki/File:Scarborough_Fair.ogg), voz de Makemi. Licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); la versión de este juego se comparte con la misma licencia. Con guitarra añadida.
+- *I saw my lady weep*, John Dowland (1600): [David W. Solomons](https://commons.wikimedia.org/wiki/File:Dowland_I_saw_my_lady_weep_performed_by_David_Solomons.ogg), voz y guitarra. Licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); la versión de este juego se comparte con la misma licencia.
+- *Up I arose*, canción anónima inglesa: [David W. Solomons](https://commons.wikimedia.org/wiki/File:Up_I_arose_arranged_and_performed_by_D_W_Solomons.ogg). Licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); la versión de este juego se comparte con la misma licencia.
+- *It was a lover and his lass*, Thomas Morley (1600): [David W. Solomons](https://commons.wikimedia.org/wiki/File:Morley_It_was_a_lover_and_his_lass_performed_by_D_W_Solomons.ogg). Licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); la versión de este juego se comparte con la misma licencia.
+- *C'est mon amy*, anónimo: [Magdalena Tomsińska, laúd; Collegium Vocale](https://commons.wikimedia.org/wiki/File:Anonymous-cest-mon-amy.ogg). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
 Trovador: [Lutenist](https://commons.wikimedia.org/wiki/File:Wincenty_Trojanowski_-_Lutenist_-_MP_2074_MNW_-_National_Museum_in_Warsaw.jpg), Wincenty Trojanowski, Museo Nacional de Varsovia. Dominio público.
 
