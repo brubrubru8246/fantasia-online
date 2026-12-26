@@ -18,8 +18,10 @@ window.sala = {
     if (turno !== this.turno) return;
     const yo = crear ? new Peer(PREFIJO + codigo, { config: { iceServers: ICE } }) : new Peer({ config: { iceServers: ICE } });
     this.yo = yo;
-    yo.on('open', () => {
-      if (turno !== this.turno) return;
+    let abierta = false;
+    yo.on('open', () => { // también salta al reconectar: entonces la partida ya está en marcha
+      if (turno !== this.turno || abierta) return;
+      abierta = true;
       if (crear) di('lista', '', JSON.stringify(ICE));
       else this.hilo(yo.connect(PREFIJO + codigo, { reliable: true, serialization: 'json' }), di);
     });
